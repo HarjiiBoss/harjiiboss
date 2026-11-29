@@ -17,7 +17,21 @@ I analyse customer, product and credit-risk data and turn it into recommendation
 - **Start with the decision.** Define the business question, success measures and decision criteria before interpreting results.
 - **Validate before reporting.** Check row counts, joins, filters and calculated metrics against their underlying outputs.
 - **Make limitations visible.** Distinguish what the data supports from what it cannot establish.
-- **Document the process.** Use a phase-based workflow and a figure-checking script in my [Data Analysis Playbook](https://github.com/HarjiiBoss/analytics-playbook).
+- **Document the process.** Follow a phase-based workflow in my [Data Analysis Playbook](https://github.com/HarjiiBoss/analytics-playbook), with five check tools that run as pre-commit hooks and verify every published figure.
+
+---
+
+## Client Work
+
+### 📋 Baseline Survey Analysis — Private Client
+*Excel · Word · Sep–Nov 2026*
+
+End-to-end analysis of a 788-record, 221-column KoboCollect export covering three respondent groups, built entirely in Excel at the client's request. Details are anonymised and no data is shared, as agreed with the client.
+
+- Split the export into one cleaned dataset per respondent group; kept the raw export unmodified and recorded every change in a data-cleaning log.
+- Ran 66 significance tests (t-tests, ANOVA and chi-square) with effect sizes and a Bonferroni threshold.
+- Built an interactive dashboard in which every result is a formula traceable to the cleaned data, plus a step-by-step guide so a colleague could reproduce the analysis.
+- Wrote the final report in Word at the client's request: methodology, results, recommendations and appendices on cleaning decisions and statistical tests.
 
 ---
 
@@ -38,7 +52,7 @@ Analysed an A/B test involving 90,189 mobile-game players to assess whether movi
 ### 💳 Fintech Credit Risk Analysis
 *SQL · MySQL · Python · pandas · scikit-learn · Tableau*
 
-Built a bureau-independent behavioural risk segmentation and custom Exposure Index for 149,999 borrowers. This was the capstone project for the 3MTT Data Analysis & Visualization programme.
+Built a bureau-independent behavioural risk segmentation and custom Exposure Index for 149,999 borrowers. This was the capstone project for the 3MTT Data Analysis & Visualization programme and was selected as one of Kwara State's top 10 finalists for the 3MTT Airtel NextGen Knowledge Showcase 2.0 (Financial Inclusion track).
 
 - The Critical behavioural-risk tier had a **47.11%** default rate, compared with **2.23%** in the Low tier. Borrowers classified as Critical on both risk and exposure had a **55.0%** default rate.
 - Investigated placeholder delinquency codes rather than automatically discarding them. The 269 affected borrowers had a **54.65%** default rate.
@@ -124,6 +138,7 @@ Designed a normalised MySQL schema and Python/SQLAlchemy ETL pipeline for 8,399 
 | **Statistics** | A/B testing, hypothesis testing, confidence intervals, power analysis, bootstrap methods, chi-square tests, logistic regression |
 | **Reporting & visualisation** | Tableau, Excel dashboards, Power Query, PivotTables, executive summaries |
 | **Workflow** | Git, GitHub, VS Code, MySQL Workbench, TablePlus |
+| **AI workflow** | AI-assisted coding and documentation, with automated checks that verify every published figure |
 
 ---
 
