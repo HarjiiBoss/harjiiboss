@@ -146,7 +146,7 @@ Designed a normalised MySQL schema and Python/SQLAlchemy ETL pipeline for 8,399 
 
 | Certification or programme | Issuer | Date |
 |---|---|---|
-| [Associate Data Analyst in SQL](https://www.datacamp.com/certificate/DAA0015344805241) | DataCamp | Jul 2026 |
+| [Associate Data Analyst](https://www.datacamp.com/certificate/DAA0015344805241) | DataCamp | Jul 2026 |
 | Data Analysis & Visualization programme (capstone: Fintech Credit Risk Analysis) | 3MTT (NITDA) | Sep 2026 |
 | Data Analytics Programme (capstone: Logistics Operations Performance Analysis) | TS Academy | Jul 2026 |
 | Job simulations: Quantium Data Analytics, Deloitte Australia Data Analytics, BCG Data for Decision Makers | Forage | May–Jun 2026 |
