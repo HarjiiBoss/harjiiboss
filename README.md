@@ -37,6 +37,18 @@ End-to-end analysis of a 788-record, 221-column KoboCollect export covering thre
 
 ## Featured Projects
 
+### 🛒 GA4 E-Commerce Funnel — Which Step to Test First, and for Whom?
+*BigQuery SQL · Python · statsmodels · Tableau*
+
+Analysed Google's obfuscated GA4 sample of the Google Merchandise Store (360,129 sessions) to find where the checkout funnel loses the most sessions and whether any visitor group falls short at that step. The rules for what counts as a gap were fixed before any data was examined.
+
+- **78.61%** of sessions end without viewing an item, the step where the funnel loses the most sessions.
+- New-visitor sessions view an item at **19.97%** against **25.13%** for returning sessions—a gap of **−5.16 percentage points** (95% CI: −5.53 to −4.79), the only one of eight segment gaps that meets the rules, holding in both sensitivity checks.
+- Standard errors clustered by user, because one user can have several sessions; Benjamini-Hochberg correction across the eight comparisons.
+- **Recommendation:** Run an A/B test at the product-view step aimed at new visitors, after checking that the events it relies on are recorded completely.
+
+[Repository](https://github.com/HarjiiBoss/ga4-ecommerce-funnel-analysis) · [Project page](https://taofeeksalami.com/ga4-ecommerce-funnel-analysis) · [Tableau dashboard](https://public.tableau.com/app/profile/taofeek.salami/viz/GA4FunnelWheretoTestFirst/DB01-WheretoTestFirst)
+
 ### 🎮 Cookie Cats A/B Test — Should the First Gate Stay at Level 30?
 *BigQuery SQL · Python · SciPy · statsmodels · Tableau*
 
