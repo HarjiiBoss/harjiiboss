@@ -37,6 +37,18 @@ End-to-end analysis of a 788-record, 221-column KoboCollect export covering thre
 
 ## Featured Projects
 
+### 🛍️ Online Retail CRM — Which Customers to Protect, Win Back or Leave Alone?
+*DuckDB SQL · Python · PyMC-Marketing · scikit-learn · Tableau*
+
+Analysed two years of invoice lines from a UK-based online retailer (1,067,371 lines, 5,839 customers) to size how much revenue sits with customers who are probably no longer active and to set an action for each customer segment. Every definition and threshold was fixed before the data file was opened.
+
+- An estimated **£242,648** of the past year's revenue (**3.04%**) sits with customers who are probably no longer active, an upper bound; counting purchases as invoices instead of days puts it at **£330,813**.
+- Only **37 of 4,247** customers who bought in the past year are more likely gone than still buying; Hibernating (**£76,331**) and At risk (high value) (**£67,808**) hold the most revenue at risk.
+- The MBG/NBD purchase model passed a holdout test set before the fit: **7,591** predicted against **7,720** actual purchases (ratio **0.983**). The **993 Champions** hold **67.56%** of the past year's revenue.
+- **Recommendation:** Protect the Champions and the largest accounts, give At risk (high value) customers a personal win-back contact, use low-cost contact for Hibernating customers, and test each contact against a control group before scaling it.
+
+[Repository](https://github.com/HarjiiBoss/online-retail-crm-analytics) · [Project page](https://taofeeksalami.com/online-retail-crm-analytics) · [Tableau dashboard](https://public.tableau.com/app/profile/taofeek.salami/viz/RevenueatRiskOnlineRetailCRM/DB01-RevenueatRisk)
+
 ### 🛒 GA4 E-Commerce Funnel — Which Step to Test First, and for Whom?
 *BigQuery SQL · Python · statsmodels · Tableau*
 
@@ -73,6 +85,10 @@ Built a bureau-independent behavioural risk segmentation and custom Exposure Ind
 
 [Repository](https://github.com/HarjiiBoss/fintech-credit-risk-analysis) · [Project page](https://taofeeksalami.com/fintech-credit-risk-analysis) · [Tableau dashboard](https://public.tableau.com/views/FintechCreditRiskAnalysisDashboard/DB01-ExecutiveOverview) · [Live risk check](https://f4872123.mydala.app)
 
+---
+
+## More Projects
+
 ### 📉 Telco Customer Churn Analysis
 *SQL · MySQL · Excel · Power Query*
 
@@ -85,10 +101,6 @@ Created 22 SQL queries and 17 analysis-ready datasets to support a four-dashboar
 - Churned customers had been paying about **£1.67M a year** in charges, 30.50% of total monthly charges.
 
 [Repository](https://github.com/HarjiiBoss/Telco_Customer_Churn_Analysis) · [Project page](https://taofeeksalami.com/Telco_Customer_Churn_Analysis)
-
----
-
-## More Projects
 
 ### 🚚 Logistics Operations Performance Analysis
 *Python · pandas · SciPy · Tableau · TS Academy capstone*
