@@ -17,7 +17,7 @@ I analyse customer, product and credit-risk data and turn it into recommendation
 - **Start with the decision.** Define the business question, success measures and decision criteria before interpreting results.
 - **Validate before reporting.** Check row counts, joins, filters and calculated metrics against their underlying outputs.
 - **Make limitations visible.** Distinguish what the data supports from what it cannot establish.
-- **Document the process.** Follow a phase-based workflow in my [Data Analysis Playbook](https://github.com/HarjiiBoss/analytics-playbook), with five check tools that run as pre-commit hooks and verify every published figure.
+- **Document the process.** Follow a phase-based workflow in my [Data Analysis Playbook](https://github.com/HarjiiBoss/analytics-playbook), with six check tools that verify every published figure and stop unfinished work from going public. Three of them run on every commit.
 
 ---
 
