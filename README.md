@@ -37,6 +37,18 @@ End-to-end analysis of a 788-record, 221-column KoboCollect export covering thre
 
 ## Featured Projects
 
+### 🏠 Mortgage Credit Risk — Where Should the Cut-Off Sit, and What Loss Remains?
+*DuckDB SQL · Python · statsmodels · scikit-learn · Tableau*
+
+Built a mortgage application score on Freddie Mac loan-level data (50,000 sampled loans per origination year, 2006–2008 and 2016–2019) and set out three cut-off options with their expected loss. Default means 90 or more days delinquent, REO acquisition or a credit-loss termination within 24 months of the first payment; the definition was fixed before the data was loaded.
+
+- On **24,289** later loans the score was not built on, its AUC was **0.809** (95% CI: 0.775–0.841) against a pass mark of 0.70 set in advance, and predicted default rates fell inside the observed 95% interval in all **10** risk bands.
+- Declining the riskiest band (**12.1%** of loans) and referring the next (**11.2%**) leaves an accepted default rate of **0.225%**, against **0.552%** for all loans.
+- Expected loss is **0.0135%** of original balance at base-case loss severity and **0.200%** at the 2006–2008 level, so the level of loss depends on the severity assumed.
+- **Recommendation:** Choose one of the three cut-off options against underwriting capacity, price at both loss severities, and check stability and back-test every quarter.
+
+[Repository](https://github.com/HarjiiBoss/mortgage-credit-risk-expected-loss) · [Project page](https://taofeeksalami.com/mortgage-credit-risk-expected-loss) · [Tableau dashboard](https://public.tableau.com/app/profile/taofeek.salami/viz/MortgageCreditRiskExpectedLoss/DB01-Cut-offOptionsandExpectedLoss)
+
 ### 🛍️ Online Retail CRM — Which Customers to Protect, Win Back or Leave Alone?
 *DuckDB SQL · Python · PyMC-Marketing · scikit-learn · Tableau*
 
@@ -61,18 +73,6 @@ Analysed Google's obfuscated GA4 sample of the Google Merchandise Store (360,129
 
 [Repository](https://github.com/HarjiiBoss/ga4-ecommerce-funnel-analysis) · [Project page](https://taofeeksalami.com/ga4-ecommerce-funnel-analysis) · [Tableau dashboard](https://public.tableau.com/app/profile/taofeek.salami/viz/GA4FunnelWheretoTestFirst/DB01-WheretoTestFirst)
 
-### 🎮 Cookie Cats A/B Test — Should the First Gate Stay at Level 30?
-*BigQuery SQL · Python · SciPy · statsmodels · Tableau*
-
-Analysed an A/B test involving 90,189 mobile-game players to assess whether moving the first progression gate from level 30 to level 40 affected seven-day retention. Decision criteria were defined before the outcome data was examined.
-
-- Seven-day retention was **19.0%** for the level-30 group and **18.2%** for the level-40 group—a difference of **−0.8 percentage points** for level 40 (95% CI: −1.3 to −0.3 percentage points; *p* = 0.002).
-- **Recommendation:** Keep the first gate at level 30 based on the retention evidence.
-- Checked the result with a sample-ratio test, power analysis, a bootstrap confidence interval and three sensitivity checks.
-- **Scope limitation:** The analysis evaluates retention, not revenue or in-app purchases.
-
-[Repository](https://github.com/HarjiiBoss/cookie-cats-ab-test) · [Project page](https://taofeeksalami.com/cookie-cats-ab-test) · [Tableau dashboard](https://public.tableau.com/views/CookieCats-ShouldtheFirstGateStayatLevel30/CookieCatsShouldtheFirstGateStayatLevel30)
-
 ### 💳 Fintech Credit Risk Analysis
 *SQL · MySQL · Python · pandas · scikit-learn · Tableau*
 
@@ -88,6 +88,18 @@ Built a bureau-independent behavioural risk segmentation and custom Exposure Ind
 ---
 
 ## More Projects
+
+### 🎮 Cookie Cats A/B Test — Should the First Gate Stay at Level 30?
+*BigQuery SQL · Python · SciPy · statsmodels · Tableau*
+
+Analysed an A/B test involving 90,189 mobile-game players to assess whether moving the first progression gate from level 30 to level 40 affected seven-day retention. Decision criteria were defined before the outcome data was examined.
+
+- Seven-day retention was **19.0%** for the level-30 group and **18.2%** for the level-40 group—a difference of **−0.8 percentage points** for level 40 (95% CI: −1.3 to −0.3 percentage points; *p* = 0.002).
+- **Recommendation:** Keep the first gate at level 30 based on the retention evidence.
+- Checked the result with a sample-ratio test, power analysis, a bootstrap confidence interval and three sensitivity checks.
+- **Scope limitation:** The analysis evaluates retention, not revenue or in-app purchases.
+
+[Repository](https://github.com/HarjiiBoss/cookie-cats-ab-test) · [Project page](https://taofeeksalami.com/cookie-cats-ab-test) · [Tableau dashboard](https://public.tableau.com/views/CookieCats-ShouldtheFirstGateStayatLevel30/CookieCatsShouldtheFirstGateStayatLevel30)
 
 ### 📉 Telco Customer Churn Analysis
 *SQL · MySQL · Excel · Power Query*
