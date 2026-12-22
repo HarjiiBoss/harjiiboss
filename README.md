@@ -54,7 +54,7 @@ Built a mortgage application score on Freddie Mac loan-level data (50,000 sample
 
 Analysed two years of invoice lines from a UK-based online retailer (1,067,371 lines, 5,839 customers) to size how much revenue sits with customers who are probably no longer active and to set an action for each customer segment. Every definition and threshold was fixed before the data file was opened.
 
-- An estimated **£242,648** of the past year's revenue (**3.04%**) sits with customers who are probably no longer active, an upper bound; counting purchases as invoices instead of days puts it at **£330,813**.
+- An estimated **£242,648** of the past year's revenue (**3.04%**) sits with customers who are probably no longer active; counting purchases as invoices instead of days puts it at **£330,813**.
 - Only **37 of 4,247** customers who bought in the past year are more likely gone than still buying; Hibernating (**£76,331**) and At risk (high value) (**£67,808**) hold the most revenue at risk.
 - The MBG/NBD purchase model passed a holdout test set before the fit: **7,591** predicted against **7,720** actual purchases (ratio **0.983**). The **993 Champions** hold **67.56%** of the past year's revenue.
 - **Recommendation:** Protect the Champions and the largest accounts, give At risk (high value) customers a personal win-back contact, use low-cost contact for Hibernating customers, and test each contact against a control group before scaling it.
