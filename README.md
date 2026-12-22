@@ -33,6 +33,16 @@ End-to-end analysis of a 788-record, 221-column KoboCollect export covering thre
 - Built an interactive dashboard in which every result is a formula traceable to the cleaned data, plus a step-by-step guide so a colleague could reproduce the analysis.
 - Wrote the final report in Word at the client's request: methodology, results, recommendations and appendices on cleaning decisions and statistical tests.
 
+### 🧾 Barcode Sales & Inventory System — Online Seller
+*Excel · VBA · Dec 2026–present*
+
+A paid system for a repeat client who sells online, after earlier sales tracking in Excel; live with about 229 products in 14 categories. Details are anonymised and no client data is shared.
+
+- Built a sales file that scans each product, saves the sale, updates stock and prints a receipt, with buttons to cancel or correct a receipt.
+- Kept cost prices and profit in a separate encrypted file, so the sales rep never sees them, with a dashboard of profit by date range, product, category and sales channel.
+- Set up the laptop, receipt printer and scanner, and trained the client remotely.
+- Agreed a paid monthly business report and analysis as follow-on work.
+
 ---
 
 ## Featured Projects
