@@ -93,7 +93,7 @@ Built a bureau-independent behavioural risk segmentation and custom Exposure Ind
 - A logistic-regression model using the tiers achieved **0.83 AUC** on held-out data and identified **72% of defaulters** at the evaluated threshold.
 - Missing income affected **19.82%** of borrowers; these records were retained in an explicit `Indeterminate` category rather than imputed.
 
-[Repository](https://github.com/HarjiiBoss/fintech-credit-risk-analysis) · [Project page](https://taofeeksalami.com/fintech-credit-risk-analysis) · [Tableau dashboard](https://public.tableau.com/views/FintechCreditRiskAnalysisDashboard/DB01-ExecutiveOverview) · [Live risk check](https://f4872123.mydala.app)
+[Repository](https://github.com/HarjiiBoss/fintech-credit-risk-analysis) · [Project page](https://taofeeksalami.com/fintech-credit-risk-analysis) · [Tableau dashboard](https://public.tableau.com/views/FintechCreditRiskAnalysisDashboard/DB01-ExecutiveOverview)
 
 ---
 
