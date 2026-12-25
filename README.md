@@ -7,7 +7,7 @@ I analyse customer, product and credit-risk data and turn it into recommendation
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-taofeeksalami.com-1F2937?style=for-the-badge)](https://taofeeksalami.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/taofeek-salami-460a93245)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](#contact)
+[![Email](https://img.shields.io/badge/Email-salamitaofeek92%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](#user-content-contact)
 [![DataCamp Certified](https://img.shields.io/badge/DataCamp-Certified%20Associate%20Data%20Analyst-05192D?style=for-the-badge)](https://www.datacamp.com/certificate/DAA0015344805241)
 
 ---
@@ -17,7 +17,7 @@ I analyse customer, product and credit-risk data and turn it into recommendation
 - **Start with the decision.** Define the business question, success measures and decision criteria before interpreting results.
 - **Validate before reporting.** Check row counts, joins, filters and calculated metrics against their underlying outputs.
 - **Make limitations visible.** Distinguish what the data supports from what it cannot establish.
-- **Document the process.** Follow a phase-based workflow in my [Data Analysis Playbook](https://github.com/HarjiiBoss/analytics-playbook), with six tools that compare published figures with the outputs and flag unfinished work before it goes public. Three of them run on every commit.
+- **Document the process.** Follow a phase-based workflow in my [Data Analysis Playbook](https://github.com/HarjiiBoss/analytics-playbook), with six check tools covering notebooks, figures, charts, dashboards and publication. Three of them run on every commit.
 
 ---
 
