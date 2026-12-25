@@ -7,7 +7,7 @@ I analyse customer, product and credit-risk data and turn it into recommendation
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-taofeeksalami.com-1F2937?style=for-the-badge)](https://taofeeksalami.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/taofeek-salami-460a93245)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:salamitaofeek92@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](#contact)
 [![DataCamp Certified](https://img.shields.io/badge/DataCamp-Certified%20Associate%20Data%20Analyst-05192D?style=for-the-badge)](https://www.datacamp.com/certificate/DAA0015344805241)
 
 ---
@@ -17,7 +17,7 @@ I analyse customer, product and credit-risk data and turn it into recommendation
 - **Start with the decision.** Define the business question, success measures and decision criteria before interpreting results.
 - **Validate before reporting.** Check row counts, joins, filters and calculated metrics against their underlying outputs.
 - **Make limitations visible.** Distinguish what the data supports from what it cannot establish.
-- **Document the process.** Follow a phase-based workflow in my [Data Analysis Playbook](https://github.com/HarjiiBoss/analytics-playbook), with six check tools that check published figures against the outputs and flag unfinished work before it goes public. Three of them run on every commit.
+- **Document the process.** Follow a phase-based workflow in my [Data Analysis Playbook](https://github.com/HarjiiBoss/analytics-playbook), with six tools that compare published figures with the outputs and flag unfinished work before it goes public. Three of them run on every commit.
 
 ---
 
@@ -136,14 +136,17 @@ Built a bureau-independent behavioural risk segmentation and custom Exposure Ind
 
 ---
 
-![GitHub Stats](github-metrics.svg)
-
----
-
 ## Contact
 
 I'm open to **Data Analyst opportunities in credit risk, product and CRM/customer analytics**, including remote full-time and contract roles.
 
-- **Email:** [salamitaofeek92@gmail.com](mailto:salamitaofeek92@gmail.com)
+**Email:**
+
+```text
+salamitaofeek92@gmail.com
+```
+
+[Open in Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=salamitaofeek92@gmail.com) · [Open in your mail app](mailto:salamitaofeek92@gmail.com)
+
 - **LinkedIn:** [taofeek-salami](https://linkedin.com/in/taofeek-salami-460a93245)
 - **Portfolio:** [taofeeksalami.com](https://taofeeksalami.com) — project pages, dashboards and certificates
